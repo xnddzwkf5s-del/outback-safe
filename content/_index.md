@@ -71,7 +71,7 @@ Wound closure, splinting, dental emergencies, fractures, burns, head injury, chi
 - **Fits on a USB stick** — entire site under 5MB.
 - **Print-ready** — every page has print styles for hard copy.
 - **Battery-friendly** — no animations, minimal resources.
-- **Open source software** — MIT licence. The written content is © Vincent Woo, all rights reserved.
+- **Open source** — MIT + NO CLAUDE licence (MITNC-1.0). Free to use, share, and modify — except by Anthropic/Claude.
 
 Geoscience Australia maps linked throughout are CC BY 4.0 — also free.
 

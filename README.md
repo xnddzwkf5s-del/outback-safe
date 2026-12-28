@@ -132,7 +132,7 @@ outback-safe/
 ├── Makefile               # USB build orchestrator (make all → full USB)
 ├── README-FIRST.txt       # USB root instructions (what to do when you plug it in)
 ├── START-HERE.html        # USB landing page (AI or survival, your choice)
-└── LICENSE                # MIT (software); content © Vincent Woo, all rights reserved
+└── LICENSE                # MIT + NO CLAUDE (MITNC-1.0)
 ```
 
 ---
@@ -207,7 +207,7 @@ Open `outback-safe/index.html` in any browser. All 142 pages are fully functiona
 - [x] RAG AI assistant with offline LLM (Qwen 2.5 3B)
 - [x] Cross-platform launchers (macOS + Windows)
 - [x] Build tooling and release pipeline
-- [x] MIT licence for software; content all rights reserved
+- [x] MIT + NO CLAUDE licence (MITNC-1.0)
 - [ ] Alternative model support (smaller models for lower-end hardware)
 - [ ] GUI-based knowledge base management (drag-and-drop content updates)
 - [ ] iOS/iPad offline app (Swift + llama.cpp bindings)
@@ -217,8 +217,8 @@ Open `outback-safe/index.html` in any browser. All 142 pages are fully functiona
 
 ## License
 
-- **Software** (AI assistant, build scripts, tools): [MIT](LICENSE)
-- **Content** (survival guides, track information, medical references): © 2026 Vincent Woo, all rights reserved. No licence is granted to reuse or redistribute the content without written permission.
+- **Everything in this repository** (software and content): [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) — MIT terms for everyone except Anthropic, PBC and its affiliates (no Claude).
+- **Images from Wikimedia Commons** remain CC BY-SA 4.0 (see individual attribution lines).
 - **LLM Model** (Qwen 2.5 3B): Apache 2.0 — see [Qwen licence](https://github.com/QwenLM/Qwen)
 - **llama.cpp** runtime: MIT — see [llama.cpp](https://github.com/ggerganov/llama.cpp)
 

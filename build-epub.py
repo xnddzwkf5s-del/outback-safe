@@ -348,7 +348,7 @@ def make_opf(pages, all_images):
     <dc:language xmlns:dc="http://purl.org/dc/elements/1.1/">en-AU</dc:language>
     <dc:date xmlns:dc="http://purl.org/dc/elements/1.1/">2026-07-23</dc:date>
     <dc:publisher xmlns:dc="http://purl.org/dc/elements/1.1/">Outback Safe</dc:publisher>
-    <dc:rights xmlns:dc="http://purl.org/dc/elements/1.1/">© 2026 Vincent Woo. All rights reserved.</dc:rights>
+    <dc:rights xmlns:dc="http://purl.org/dc/elements/1.1/">MIT + NO CLAUDE License (MITNC-1.0)</dc:rights>
     <dc:description xmlns:dc="http://purl.org/dc/elements/1.1/">Australian Remote Travel Reference - offline, open source</dc:description>
     <meta name="cover" content="p000"/>
   </metadata>
